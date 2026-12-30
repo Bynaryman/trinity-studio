@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a problem with the editor, Live edit, MIDI, audio or your library.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing Trinity Studio. Please leave out private program data, raw SysEx, library exports and personal details. You do not need to write to rack memory to file a report.
+  - type: input
+    id: environment
+    attributes:
+      label: Device, operating system and browser or MIDI host
+      description: Include version numbers if known. On iPad, name the app you used to open the editor.
+    validations:
+      required: true
+  - type: input
+    id: connection
+    attributes:
+      label: Hardware and MIDI connection
+      description: Rack model, firmware if known, MIDI interface or adapter, global channel and port routing. Leave blank for offline bugs.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What steps reproduce the problem?
+      placeholder: |
+        1. Open the hosted editor or a local build.
+        2. Connect and receive a program.
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+      description: Include the exact error text after removing private details.
+    validations:
+      required: true
+  - type: textarea
+    id: live
+    attributes:
+      label: For Live edit or MIDI issues
+      description: Did Receive work? Did Live edit reach ON? Which control did you change? Did Send to buffer work? What was the last MIDI monitor operation and did the rack reply?

@@ -1,0 +1,37 @@
+{
+  "name": "trinity-studio",
+  "version": "0.2.0",
+  "description": "Browser editor and librarian for Korg TR-Rack PCM programs",
+  "author": "Louis Ledoux (Binaryman)",
+  "license": "MIT",
+  "homepage": "https://bynaryman.github.io/apps/tr-rack/",
+  "repository": "github:Bynaryman/trinity-studio",
+  "bugs": "https://github.com/Bynaryman/trinity-studio/issues",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "app": "node scripts/start.mjs",
+    "build": "tsc -b && node scripts/build-public.mjs --root",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run src",
+    "test:ui": "playwright test",
+    "build:public": "tsc -b && node scripts/build-public.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/webmidi": "^2.0.10",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2",
+    "vitest": "^5.1.0"
+  }
+}
